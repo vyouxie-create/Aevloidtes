@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AEVLO ID — Top Up Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header glass">
+  <img src="assets/aevlo-logo-transparent.png" class="logo" alt="AEVLO">
+  <a href="admin.html" class="admin-link">Admin</a>
+</header>
+<main>
+  <section class="banner glass"><img src="assets/aevlo-banner.png" alt="AEVLO Top Up"></section>
+  <section class="shop">
+    <div class="eyebrow">AEVLO STORE</div>
+    <h1>Top Up Game</h1>
+    <p class="muted">Pilih game, masukkan ID, pilih nominal, lalu bayar dengan QR DANA.</p>
+
+    <div class="tabs">
+      <button class="tab active" data-game="Free Fire"><img src="assets/free-fire-logo.png">Free Fire</button>
+      <button class="tab" data-game="Mobile Legends"><b>ML</b>Mobile Legends</button>
+    </div>
+
+    <div class="card">
+      <label>User ID<input id="playerId" inputmode="numeric" placeholder="Contoh: 123456789"></label>
+      <label id="zoneLabel" class="hidden">Zone / Server<input id="zoneId" inputmode="numeric" placeholder="Contoh: 1234"></label>
+      <div class="eyebrow package-label">NOMINAL</div>
+      <div id="packages" class="packages"></div>
+      <label>Nomor WhatsApp Customer <span class="optional">(opsional)</span><input id="customerPhone" inputmode="tel" placeholder="08xxxxxxxxxx"></label>
+      <button id="checkout" class="primary">Lanjut Pembayaran →</button>
+    </div>
+  </section>
+</main>
+<div id="toast" class="toast"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

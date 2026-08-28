@@ -1,0 +1,18 @@
+# AEVLO — Tanpa Firebase / Backend
+
+Alur:
+1. Customer isi User ID, nominal, dan nomor WhatsApp lalu klik "Lanjut Pembayaran".
+2. Halaman pembayaran langsung menampilkan QR dari `assets/qr-dana.png`.
+3. Order disimpan di `localStorage` browser dengan status `PENDING`.
+4. Admin buka `admin.html`, login menggunakan:
+   Email: aevloid@gmail.com
+   Password: aevlo#324V
+5. Admin melihat ID customer/order dan menekan "Konfirmasi Pembayaran".
+6. Setelah status menjadi PAID, halaman customer menampilkan tombol "Lanjut ke WhatsApp".
+7. Tombol WhatsApp mengirim ID customer dan harga ke 087735545321.
+
+PENTING:
+- Versi ini TIDAK memakai Firebase, database online, API, atau backend.
+- Data order hanya tersimpan di localStorage browser. Karena itu admin dan customer harus memakai browser/perangkat yang sama agar data yang sama bisa dibaca. Untuk admin di perangkat berbeda atau akses online multi-user, wajib ada server/database/backend.
+- Password admin di dalam JavaScript BUKAN keamanan nyata; siapa pun yang bisa melihat source website dapat mengetahuinya. Ini cocok untuk demo/pengujian lokal, bukan sistem produksi.
+- Pastikan file `style.css` dan folder `assets/` dari website asli tetap berada di folder yang sama.
